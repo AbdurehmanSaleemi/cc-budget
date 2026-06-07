@@ -1,0 +1,7 @@
+{
+  "statusLine": {
+    "type": "command",
+    "command": "node \"${CLAUDE_PLUGIN_ROOT}/bin/cc-budget.js\" statusline",
+    "padding": 1
+  }
+}

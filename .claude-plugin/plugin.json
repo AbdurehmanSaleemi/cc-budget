@@ -1,0 +1,11 @@
+{
+  "name": "cc-budget",
+  "description": "Track session token/USD spend against a configurable budget, plan work to fit it, and keep Claude Code within budget.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Saleemi",
+    "email": "saleemi@texagon.io"
+  },
+  "license": "MIT",
+  "keywords": ["budget", "cost", "tokens", "usage", "spend"]
+}

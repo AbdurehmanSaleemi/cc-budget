@@ -1,0 +1,27 @@
+{
+  "name": "cc-budget",
+  "version": "0.1.0",
+  "description": "Track session token/USD spend against a configurable budget, plan work to fit it, and keep Claude Code within budget.",
+  "license": "MIT",
+  "author": "Saleemi <saleemi@texagon.io>",
+  "type": "commonjs",
+  "bin": {
+    "cc-budget": "bin/cc-budget.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "coverage": "node --test --experimental-test-coverage"
+  },
+  "keywords": ["claude-code", "plugin", "budget", "cost", "tokens", "usage"],
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "commands",
+    "hooks",
+    "settings.json",
+    ".claude-plugin"
+  ]
+}

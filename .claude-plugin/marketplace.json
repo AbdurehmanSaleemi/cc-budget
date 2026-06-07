@@ -1,0 +1,21 @@
+{
+  "name": "cc-budget",
+  "owner": {
+    "name": "AbdurehmanSaleemi",
+    "email": "team-nadeem-claude@texagon.io"
+  },
+  "metadata": {
+    "description": "Marketplace hosting the cc-budget plugin — token/cost budget tracking and planning for Claude Code.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "cc-budget",
+      "source": "./",
+      "description": "Track session token spend against a configurable USD/token budget and plan work to fit it.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "keywords": ["budget", "cost", "tokens", "usage", "spend"]
+    }
+  ]
+}
