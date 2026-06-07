@@ -135,5 +135,4 @@ Contributions are welcome! Feel free to open an issue or submit a pull request.
 
 ## License
 
-MIT — free to use, modify, and distribute. Credit to the author is required.  
-© 2026 Saleemi
+MIT — free to use, modify, and distribute. Credit to the author is required.
